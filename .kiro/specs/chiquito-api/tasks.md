@@ -134,18 +134,18 @@
     - Test 405 for invalid methods
     - _Requirements: 6.2, 6.3, 6.4, 8.1, 8.2_
 
-- [-] 8. Create server entry point
-  - [ ] 8.1 Implement server.ts with app initialization
+- [x] 8. Create server entry point
+  - [x] 8.1 Implement server.ts with app initialization
     - Create Express app instance
     - Configure port from environment variable or default
     - Start server and log startup message
     - Export app for testing
     - _Requirements: 9.1_
 
-- [ ] 9. Checkpoint - Ensure all tests pass
+- [x] 9. Checkpoint - Ensure all tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 10. Add property test for content type inclusion
+- [x] 10. Add property test for content type inclusion
   - **Property 3: Get all content includes both types**
   - **Validates: Requirements 3.1, 3.2**
   - Verify getAllContent returns both jokes and catchphrases when both exist

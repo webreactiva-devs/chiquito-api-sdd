@@ -50,6 +50,42 @@ describe('ContentService', () => {
     });
 
     /**
+     * Feature: chiquito-api, Property 3: Get all content includes both types
+     * Validates: Requirements 3.1, 3.2
+     */
+    it('should return both jokes and catchphrases when both exist', () => {
+      fc.assert(
+        fc.property(
+          fc.array(
+            fc.record({
+              id: fc.uuid(),
+              type: fc.constantFrom('joke' as const, 'catchphrase' as const),
+              text: fc.string({ minLength: 1 })
+            }),
+            { minLength: 2, maxLength: 20 }
+          ),
+          (items) => {
+            // Ensure we have at least one joke and one catchphrase
+            const jokes = items.filter(item => item.type === 'joke');
+            const catchphrases = items.filter(item => item.type === 'catchphrase');
+            
+            fc.pre(jokes.length >= 1 && catchphrases.length >= 1);
+            
+            const service = new ContentService(items);
+            const allContent = service.getAllContent();
+            
+            // Check that the result includes both types
+            const hasJoke = allContent.some(item => item.type === 'joke');
+            const hasCatchphrase = allContent.some(item => item.type === 'catchphrase');
+            
+            return hasJoke && hasCatchphrase;
+          }
+        ),
+        { numRuns: 100 }
+      );
+    });
+
+    /**
      * Feature: chiquito-api, Property 4: Get all content is idempotent
      * Validates: Requirements 3.4
      */
