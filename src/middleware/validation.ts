@@ -10,6 +10,7 @@ export function validateQuery<T extends z.ZodTypeAny>(schema: T) {
       schema.parse(req.query);
       next();
     } catch (error) {
+      res.type('application/json');
       if (error instanceof ZodError) {
         res.status(400).json({
           success: false,
@@ -37,6 +38,7 @@ export function validateUuidParam(paramName: string = 'id') {
       uuidSchema.parse(paramValue);
       next();
     } catch (error) {
+      res.type('application/json');
       if (error instanceof ZodError) {
         res.status(400).json({
           success: false,

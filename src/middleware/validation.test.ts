@@ -12,10 +12,12 @@ describe('Validation Middleware', () => {
   beforeEach(() => {
     mockRequest = {};
     jsonMock = jest.fn();
-    statusMock = jest.fn().mockReturnValue({ json: jsonMock });
+    const typeMock = jest.fn().mockReturnThis();
+    statusMock = jest.fn().mockReturnValue({ json: jsonMock, type: typeMock });
     mockResponse = {
       status: statusMock,
-      json: jsonMock
+      json: jsonMock,
+      type: typeMock
     };
     nextFunction = jest.fn();
   });

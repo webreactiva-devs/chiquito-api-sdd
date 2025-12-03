@@ -84,8 +84,8 @@
     - Test invalid UUID format returns 400
     - _Requirements: 5.3, 6.3, 8.3_
 
-- [ ] 6. Implement Express routes and controllers
-  - [ ] 6.1 Create route handlers for all endpoints
+- [x] 6. Implement Express routes and controllers
+  - [x] 6.1 Create route handlers for all endpoints
     - Implement GET /api/jokes/random handler
     - Implement GET /api/catchphrases/random handler
     - Implement GET /api/content handler
@@ -93,24 +93,24 @@
     - Implement GET /api/content/:id handler with UUID validation
     - _Requirements: 1.1, 2.1, 3.1, 4.1, 5.1_
   
-  - [ ] 6.2 Add error handling to route handlers
+  - [x] 6.2 Add error handling to route handlers
     - Return 404 for non-existent resources
     - Return 400 for invalid parameters
     - Return 500 for unexpected errors
     - Format all responses as JSON with ApiResponse structure
     - _Requirements: 6.1, 6.2, 6.3, 6.4, 7.1, 7.2_
   
-  - [ ] 6.3 Write property test for successful response status
+  - [x] 6.3 Write property test for successful response status
     - **Property 8: Successful responses have status 200**
     - **Validates: Requirements 6.1**
     - Test all successful operations return 200
   
-  - [ ] 6.4 Write property test for JSON response validity
+  - [x] 6.4 Write property test for JSON response validity
     - **Property 9: Response format is valid JSON**
     - **Validates: Requirements 7.1, 7.2**
     - Verify all responses are parseable JSON with correct structure
   
-  - [ ] 6.5 Write property test for Content-Type header
+  - [x] 6.5 Write property test for Content-Type header
     - **Property 10: Content-Type header is always set**
     - **Validates: Requirements 7.3**
     - Verify all responses include application/json header
