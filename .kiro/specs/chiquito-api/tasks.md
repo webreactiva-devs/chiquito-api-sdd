@@ -71,14 +71,14 @@
     - Test getById with non-existent ID
     - _Requirements: 1.3, 2.3, 3.3, 4.3, 4.4, 5.2_
 
-- [ ] 5. Create validation middleware with Zod
-  - [ ] 5.1 Implement Zod validation middleware
+- [x] 5. Create validation middleware with Zod
+  - [x] 5.1 Implement Zod validation middleware
     - Create middleware function that validates query parameters
     - Create middleware function that validates path parameters (UUID format)
     - Return 400 Bad Request with Zod error details on validation failure
     - _Requirements: 8.3, 5.3, 6.3_
   
-  - [ ] 5.2 Write unit tests for validation middleware
+  - [x] 5.2 Write unit tests for validation middleware
     - Test valid inputs pass through
     - Test invalid query parameters return 400
     - Test invalid UUID format returns 400
