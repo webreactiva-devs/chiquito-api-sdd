@@ -31,8 +31,8 @@
     - Verify all items have valid UUIDs and required fields
     - _Requirements: 3.1_
 
-- [ ] 4. Implement ContentService layer
-  - [ ] 4.1 Create ContentService class with core methods
+- [x] 4. Implement ContentService layer
+  - [x] 4.1 Create ContentService class with core methods
     - Implement getRandomJoke() method
     - Implement getRandomCatchphrase() method
     - Implement getAllContent() method
@@ -40,32 +40,32 @@
     - Implement getContentById(id: string) method
     - _Requirements: 1.1, 2.1, 3.1, 4.1, 5.1_
   
-  - [ ] 4.2 Write property test for random selection variety
+  - [x] 4.2 Write property test for random selection variety
     - **Property 2: Random selection provides variety**
     - **Validates: Requirements 1.2, 2.2**
     - Generate collection with multiple items, verify repeated calls return different items
   
-  - [ ] 4.3 Write property test for getAllContent idempotence
+  - [x] 4.3 Write property test for getAllContent idempotence
     - **Property 4: Get all content is idempotent**
     - **Validates: Requirements 3.4**
     - Verify multiple calls return same order and content
   
-  - [ ] 4.4 Write property test for search correctness
+  - [x] 4.4 Write property test for search correctness
     - **Property 5: Search returns only matching items**
     - **Validates: Requirements 4.1, 4.2**
     - Generate random search terms and data, verify all results contain term
   
-  - [ ] 4.5 Write property test for case-insensitive search
+  - [x] 4.5 Write property test for case-insensitive search
     - **Property 6: Case-insensitive search equivalence**
     - **Validates: Requirements 4.2**
     - Verify different case variations return same results
   
-  - [ ] 4.6 Write property test for ID lookup round-trip
+  - [x] 4.6 Write property test for ID lookup round-trip
     - **Property 7: Get by ID round-trip**
     - **Validates: Requirements 5.1**
     - Get all content, select ID, verify getById returns same item
   
-  - [ ] 4.7 Write unit tests for edge cases
+  - [x] 4.7 Write unit tests for edge cases
     - Test empty collection scenarios (no jokes, no catchphrases)
     - Test search with empty/whitespace query
     - Test getById with non-existent ID
