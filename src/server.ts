@@ -4,7 +4,7 @@ const DEFAULT_PORT = process.env.PORT ? parseInt(process.env.PORT) : 3000;
 const MAX_PORT = 3005;
 
 const startServer = (port: number) => {
-  const server = app.listen(port)
+  app.listen(port)
     .on('listening', () => {
       console.log(`\n🎭 Chiquito API server is running!`);
       console.log(`📍 URL: http://localhost:${port}`);
