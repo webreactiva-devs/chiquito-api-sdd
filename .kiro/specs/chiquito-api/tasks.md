@@ -115,8 +115,8 @@
     - **Validates: Requirements 7.3**
     - Verify all responses include application/json header
 
-- [ ] 7. Configure Express application and middleware
-  - [ ] 7.1 Set up Express app with middleware
+- [x] 7. Configure Express application and middleware
+  - [x] 7.1 Set up Express app with middleware
     - Configure express.json() middleware
     - Set up CORS if needed
     - Add Content-Type header middleware for all responses
@@ -126,7 +126,7 @@
     - Add global error handler
     - _Requirements: 7.3, 8.1, 8.2_
   
-  - [ ] 7.2 Write integration tests for HTTP layer
+  - [x] 7.2 Write integration tests for HTTP layer
     - Test complete request/response cycles
     - Test middleware chain execution
     - Test error handling at HTTP layer
@@ -134,7 +134,7 @@
     - Test 405 for invalid methods
     - _Requirements: 6.2, 6.3, 6.4, 8.1, 8.2_
 
-- [ ] 8. Create server entry point
+- [-] 8. Create server entry point
   - [ ] 8.1 Implement server.ts with app initialization
     - Create Express app instance
     - Configure port from environment variable or default

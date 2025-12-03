@@ -35,6 +35,14 @@ router.get('/jokes/random', (_req: Request, res: Response): void => {
   }
 });
 
+// 405 handler for /jokes/random
+router.all('/jokes/random', (_req: Request, res: Response): void => {
+  res.type('application/json').status(405).json({
+    success: false,
+    error: 'Method not allowed'
+  } as ApiResponse<never>);
+});
+
 /**
  * GET /api/catchphrases/random
  * Returns a random catchphrase
@@ -63,6 +71,14 @@ router.get('/catchphrases/random', (_req: Request, res: Response): void => {
   }
 });
 
+// 405 handler for /catchphrases/random
+router.all('/catchphrases/random', (_req: Request, res: Response): void => {
+  res.type('application/json').status(405).json({
+    success: false,
+    error: 'Method not allowed'
+  } as ApiResponse<never>);
+});
+
 /**
  * GET /api/content
  * Returns all content items
@@ -81,6 +97,14 @@ router.get('/content', (_req: Request, res: Response): void => {
       error: 'Internal server error'
     } as ApiResponse<never>);
   }
+});
+
+// 405 handler for /content (exact match)
+router.all('/content', (_req: Request, res: Response): void => {
+  res.type('application/json').status(405).json({
+    success: false,
+    error: 'Method not allowed'
+  } as ApiResponse<never>);
 });
 
 /**
@@ -102,6 +126,14 @@ router.get('/content/search', validateQuery(SearchQuerySchema), (req: Request, r
       error: 'Internal server error'
     } as ApiResponse<never>);
   }
+});
+
+// 405 handler for /content/search
+router.all('/content/search', (_req: Request, res: Response): void => {
+  res.type('application/json').status(405).json({
+    success: false,
+    error: 'Method not allowed'
+  } as ApiResponse<never>);
 });
 
 /**
@@ -131,6 +163,14 @@ router.get('/content/:id', validateUuidParam('id'), (req: Request, res: Response
       error: 'Internal server error'
     } as ApiResponse<never>);
   }
+});
+
+// 405 handler for /content/:id
+router.all('/content/:id', (_req: Request, res: Response): void => {
+  res.type('application/json').status(405).json({
+    success: false,
+    error: 'Method not allowed'
+  } as ApiResponse<never>);
 });
 
 export default router;

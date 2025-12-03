@@ -24,7 +24,6 @@ app.use((_req: Request, res: Response) => {
   } as ApiResponse<never>);
 });
 
-// 405 handler for invalid methods (handled by Express default behavior)
 // Global error handler
 app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
   console.error(err.stack);
