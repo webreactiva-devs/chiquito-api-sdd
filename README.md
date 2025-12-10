@@ -2,7 +2,7 @@
 
 Una API REST que sirve chistes y frases célebres del mítico humorista español Chiquito de la Calzada. ¡Fistro pecador!
 
-> Creada con el patrón SDD
+> Creada con el patrón SDD para la Guía para aprender SDD con Agentes de IA, Kiro o Spec-kit https://premium.danielprimo.io/podcast/premium/guia-sdd
 
 ## 📋 Descripción
 
